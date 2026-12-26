@@ -6,13 +6,13 @@
     "region": "Київська область",
     "url": "https://www.dtek-krem.com.ua/ua/shutdowns"
   },
-  "updatedAt": "2026-12-26T17:50:52+02:00",
+  "updatedAt": "2026-12-26T20:56:50+02:00",
   "status": {
     "ok": true,
     "code": "ok",
     "message": null,
-    "contentHash": "sha256:a7a7d36f5329ae446d9f6ccf3ecaa5329cca4f59446cf8f818ee77c50ccaa4a6",
-    "sourceUpdatedAt": "26.12.2026 17:44"
+    "contentHash": "sha256:34e8a928026246614ae63c6561f837d31bd3bcb1002355181f43bdcf7ed87df1",
+    "sourceUpdatedAt": "26.12.2026 20:52"
   },
   "notice": {
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
@@ -405,13 +405,6 @@
         {
           "start": "2026-12-26T14:30:00+02:00",
           "end": "2026-12-26T18:30:00+02:00",
-          "kind": "off",
-          "type": "planned",
-          "origin": "fact"
-        },
-        {
-          "start": "2026-12-26T21:30:00+02:00",
-          "end": "2026-12-26T22:00:00+02:00",
           "kind": "off",
           "type": "planned",
           "origin": "fact"
@@ -3928,7 +3921,7 @@
           }
         }
       },
-      "updateFact": "26.12.2026 17:44"
+      "updateFact": "26.12.2026 20:52"
     },
     "fact": {
       "data": {
@@ -4033,7 +4026,7 @@
             "19": "first",
             "20": "yes",
             "21": "yes",
-            "22": "second",
+            "22": "yes",
             "23": "yes",
             "24": "yes"
           },
@@ -4247,7 +4240,7 @@
           }
         }
       },
-      "update": "26.12.2026 17:44",
+      "update": "26.12.2026 20:52",
       "today": 1798236000
     }
   }
