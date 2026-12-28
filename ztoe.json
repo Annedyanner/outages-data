@@ -6,11 +6,11 @@
     "region": "Житомирська область",
     "url": "https://www.ztoe.com.ua/unhooking-search.php"
   },
-  "updatedAt": "2026-12-28T13:49:03+02:00",
+  "updatedAt": "2026-12-28T14:01:32+02:00",
   "status": {
-    "ok": true,
-    "code": "ok",
-    "message": null,
+    "ok": false,
+    "code": "timeout",
+    "message": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ztoe.com.ua/unhooking-search.php Call log: - navigating to \"https://www.ztoe.com.ua/unhooking-search.php\", waiting until \"domcontentloaded\"",
     "contentHash": "sha256:0ed06bd84a1840ece8d9abb79a43f1053d79b2601e55a6eba67a1d122bdf84f5",
     "sourceUpdatedAt": "28.12.2026 13:30"
   },
