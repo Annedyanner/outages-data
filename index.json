@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T02:43:04+02:00",
+  "generatedAt": "2026-12-31T12:46:28+02:00",
   "sources": [
     {
       "id": "dtek-dnem",
       "name": "ДТЕК Дніпровські електромережі",
       "region": "Дніпропетровська область",
-      "updatedAt": "2026-12-30T02:43:04+02:00",
-      "status": "waf_blocked",
+      "updatedAt": "2026-12-31T12:46:28+02:00",
+      "status": "ok",
       "groups": [
         "1.1",
         "1.2",
