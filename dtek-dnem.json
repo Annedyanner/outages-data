@@ -6,11 +6,11 @@
     "region": "Дніпропетровська область",
     "url": "https://www.dtek-dnem.com.ua/ua/shutdowns"
   },
-  "updatedAt": "2026-12-31T22:39:14+02:00",
+  "updatedAt": "2026-12-31T22:41:16+02:00",
   "status": {
-    "ok": false,
-    "code": "timeout",
-    "message": "page.goto: net::ERR_CONNECTION_RESET at https://www.dtek-dnem.com.ua/ua/shutdowns Call log: - navigating to \"https://www.dtek-dnem.com.ua/ua/shutdowns\", waiting until \"domcontentloaded\"",
+    "ok": true,
+    "code": "ok",
+    "message": null,
     "contentHash": "sha256:c7b98b8c7402d7fb08d1445bdeb38800837bec44ca8f7485c9027b9de64abfc2",
     "sourceUpdatedAt": "31.12.2026 19:54"
   },
