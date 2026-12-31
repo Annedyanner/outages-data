@@ -26,6 +26,45 @@ jobs:
             echo "::warning::Could not fetch upstream/main, continuing with fork's current code"
           fi
 
+      - name: Patch browser proxy support
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+        run: |
+          if [ -z "$PROXY_URL" ]; then
+            echo "No PROXY_URL secret configured, skipping proxy patch."
+            exit 0
+          fi
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const file = "src/core/browser.js";
+            let src = fs.readFileSync(file, "utf8");
+            if (src.includes("process.env.PROXY_URL")) {
+              console.log("Upstream already supports PROXY_URL");
+              process.exit(0);
+            }
+            const marker = "storageState: storageState || undefined,";
+            if (!src.includes(marker)) {
+              throw new Error("Could not find createSession marker in src/core/browser.js");
+            }
+            const replacement = [
+              "proxy: (() => {",
+              "      const raw = process.env.PROXY_URL;",
+              "      if (!raw) return undefined;",
+              "      const u = new URL(raw);",
+              "      return {",
+              "        server: u.protocol + \"//\" + u.host,",
+              "        ...(u.username ? { username: decodeURIComponent(u.username) } : {}),",
+              "        ...(u.password ? { password: decodeURIComponent(u.password) } : {}),",
+              "      };",
+              "    })(),",
+              "    " + marker,
+            ].join("\n");
+            src = src.replace(marker, replacement);
+            fs.writeFileSync(file, src, "utf8");
+            console.log("Patched PROXY_URL support into src/core/browser.js");
+          '
+          node --check src/core/browser.js
+
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:
@@ -107,6 +146,7 @@ jobs:
         env:
           LOG_LEVEL: info
           HEADFUL: '1'
+          PROXY_URL: ${{ secrets.PROXY_URL }}
           STORAGE_STATE_PATH: ${{ github.workspace }}/.cache/state.json
           DTEK_DATA_TIMEOUT_MS: '45000'
         run: xvfb-run -a node src/index.js --out data-branch --source dtek-dnem --attempts 1
