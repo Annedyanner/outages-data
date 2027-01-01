@@ -6,17 +6,17 @@
     "region": "Дніпропетровська область",
     "url": "https://www.dtek-dnem.com.ua/ua/shutdowns"
   },
-  "updatedAt": "2027-01-01T16:57:24+02:00",
+  "updatedAt": "2027-01-01T16:59:02+02:00",
   "status": {
-    "ok": false,
-    "code": "timeout",
-    "message": "page.goto: net::ERR_CONNECTION_RESET at https://www.dtek-dnem.com.ua/ua/shutdowns Call log: - navigating to \"https://www.dtek-dnem.com.ua/ua/shutdowns\", waiting until \"domcontentloaded\"",
+    "ok": true,
+    "code": "ok",
+    "message": null,
     "contentHash": "sha256:eacda1099dbaec3f08aa27f15422933bef42a6178e85482f3e595838dbe2b0e2",
     "sourceUpdatedAt": "31.12.2026 19:54"
   },
   "notice": {
     "text": "Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
-    "fetchedAt": "2027-01-01T16:42:47+02:00"
+    "fetchedAt": "2027-01-01T16:59:02+02:00"
   },
   "groups": [
     "1.1",
